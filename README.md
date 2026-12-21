@@ -18,13 +18,13 @@ A lightweight browser extension that lets you easily extract and view transcript
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/ManX-Anon/yt-transcript-extension.git
+   git clone https://github.com/ManX-Anon/Youtube-Transcriptor.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd yt-transcript-extension
+   cd Youtube-Transcriptor
    ```
 
 3. Open Google Chrome and navigate to:
@@ -52,7 +52,7 @@ A lightweight browser extension that lets you easily extract and view transcript
 ## 📂 Project Structure
 
 ```text
-yt-transcript-extension/
+Youtube-Transcriptor/
 │
 ├── manifest.json       # Extension configuration
 ├── popup.html          # Extension popup interface
