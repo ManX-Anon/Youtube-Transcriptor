@@ -58,14 +58,8 @@ yt-transcript-extension/
 ├── popup.html          # Extension popup interface
 ├── popup.css           # Popup styling
 ├── popup.js            # Popup functionality
-├── content.js          # YouTube page interaction
-├── background.js       # Background service worker
-├── icons/              # Extension icons
-│   ├── icon16.png
-│   ├── icon48.png
-│   └── icon128.png
-│
-└── README.md           # Project documentation
+├── extract.js          # Background service worker
+|── README.md           # Project documentation
 ```
 
 *Note: Update the structure above to match your actual project files.*
