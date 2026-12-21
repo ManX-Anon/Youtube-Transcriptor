@@ -44,7 +44,7 @@ A lightweight browser extension that lets you easily extract and view transcript
 ## 🛠️ Tech Stack
 
 - HTML5
-- Manifest
+- CSS3
 - JavaScript
 - Chrome Extension APIs
 - YouTube
