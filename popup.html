@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Transcript</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Transcript</h1>
+  <select id="lang" aria-label="Caption language" hidden></select>
+  <label><input type="checkbox" id="times" checked> Timestamps</label>
+</header>
+<p id="status" role="status">Fetching transcript…</p>
+<ol id="lines"></ol>
+<footer>
+  <button id="copy" disabled>Copy</button>
+  <button id="txt" disabled>Download .txt</button>
+  <button id="srt" disabled>Download .srt</button>
+</footer>
+<script src="extract.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
